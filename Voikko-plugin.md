@@ -9,7 +9,7 @@ These instructions are for CentOS 6, but can be adapted to other OS's.
 		./configure
 		make
 		sudo make install
-		sudo ln -s /usr/local/lib/libvoikko.so.1.12.5 /usr/lib/libvoikko-1.so
+		sudo ln -s /usr/local/lib/libvoikko.so.1.12.5 /usr/lib/libvoikko.so
 
 2. Install dictionaries
 	* Download standard, medicine and morphoid dictionaries from http://www.puimula.org/htp/testing/voikko-snapshot/
