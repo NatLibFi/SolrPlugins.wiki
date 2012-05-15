@@ -36,3 +36,9 @@ These instructions are for CentOS 6, but can be adapted to other OS's.
 6. Start using the plugin with the following filter declaration in Solr schema configuration
 
         <filter class="fi.nationallibrary.ndl.solrvoikko.VoikkoBaseformFilterFactory" expandCompounds="true"/>
+
+Note that the package includes a small test app that can be used to display results of Voikko analysis. The test app can be run with the command
+
+    mvn exec:java -Dexec.mainClass="fi.nationallibrary.ndl.solrvoikko.TestApp"
+
+It reads lines from standard input (so you can just enter words) and writes results to standard output. Press Ctrl-C and Enter to quit.
