@@ -5,9 +5,7 @@ These instructions are for CentOS 6, but can be adapted to other OS's.
         cd /etc/yum.repos.d
         wget http://repos.fedorapeople.org/repos/dchen/apache-maven/epel-apache-maven.repo
         yum install malaga gcc gcc-c++ apache-maven
-
 Log out and back in for changes to take effect.
-
 2. Install Voikko
 
         cd
