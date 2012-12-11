@@ -2,14 +2,17 @@ These instructions are for CentOS 6, but can be adapted to other OS's.
 
 1. Install prerequisites and build libvoikko
 
-		yum install malaga gcc gcc-c++
-		wget http://downloads.sourceforge.net/project/voikko/libvoikko/3.4.1/libvoikko-3.4.1.tar.gz
-		tar -xzf libvoikko-3.4.1.tar.gz
-		cd libvoikko-3.4.1
-		./configure
-		make
-		sudo make install
-		sudo ln -s /usr/local/lib/libvoikko.so.1.12.5 /usr/lib/libvoikko.so
+        cd /etc/yum.repos.d
+        wget http://repos.fedorapeople.org/repos/dchen/apache-maven/epel-apache-maven.repo
+        yum install malaga gcc gcc-c++ apache-maven
+        cd
+        wget http://downloads.sourceforge.net/project/voikko/libvoikko/3.4.1/libvoikko-3.4.1.tar.gz
+        tar -xzf libvoikko-3.4.1.tar.gz
+        cd libvoikko-3.4.1
+        ./configure
+        make
+        sudo make install
+        sudo ln -s /usr/local/lib/libvoikko.so.1.12.5 /usr/lib/libvoikko.so
 
 2. Install dictionaries
 	* Download standard, medicine and morphoid dictionaries from http://www.puimula.org/htp/testing/voikko-snapshot/
