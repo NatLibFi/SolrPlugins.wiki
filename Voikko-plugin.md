@@ -15,7 +15,8 @@ Log out and back in for changes to take effect.
         ./configure
         make
         sudo make install
-        sudo ln -s /usr/local/lib/libvoikko.so.1.12.5 /usr/lib/libvoikko.so
+        sudo ln -s /usr/local/lib/libvoikko.so.1.12.5 /usr/lib/libvoikko.so.1
+        ldconfig 
 
 3. Install dictionaries
 	* Download standard, medicine and morphoid dictionaries from http://www.puimula.org/htp/testing/voikko-snapshot/
@@ -29,14 +30,14 @@ Log out and back in for changes to take effect.
     	mvn install
     	
 5. Compile and package the Voikko plugin
-		
+
         cd SolrPlugins/Voikko
         mvn compile
         mvn package
 		
 6. Copy the following jar files to solr/lib
-	* libvoikko.jar (created in step 3, found in target directory)
-	* solrvoikko-x.y.z-SNAPSHOT.jar (created in step 4, found in target directory)
+	* libvoikko.jar (created in step 4, found in target directory)
+	* solrvoikko-x.y.z-SNAPSHOT.jar (created in step 5, found in target directory)
 	* jna.jar (download from https://github.com/twall/jna)
 	
 7. Start using the plugin with the following filter declaration in Solr schema configuration
