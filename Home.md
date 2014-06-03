@@ -1,1 +1,1 @@
-Welcome to the SolrPlugins wiki!
+See the [Voikko plugin page](Voikko-plugin) for information on how to use the plugin.
