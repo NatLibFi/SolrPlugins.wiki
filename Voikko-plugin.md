@@ -44,7 +44,7 @@ Log out and back in for changes to take effect.
 
         <filter class="fi.nationallibrary.ndl.solrvoikko2.VoikkoBaseformFilterFactory" expandCompounds="true" allAnalysis="true"/>
 
-Currently the following options are available:
+The following options are available for configuring the behavior of the plugin:
 
 * minWordSize - Minimum word length to analyze. Shorter words are ignored. Default is 3.
 * expandCompounds - If true, compound words are also split (e.g. term "kuohuviiniä" is analyzed to "kuohuviini" and "kuohu" + "viini". Default is false.
