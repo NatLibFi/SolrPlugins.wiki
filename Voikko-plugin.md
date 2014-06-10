@@ -52,7 +52,7 @@ The following options are available for configuring the behavior of the plugin:
 * maxSubwordSize - Maximum split compound word length to accept. Longer words are truncated. Default is 25.
 * allAnalysis - If true, all possible analysis of the word are used. Default is false meaning only the first analysis is used.
 * cacheSize - Defines the number of analysis to keep in a shared cache. The cache helps avoid repeated analysis of a term. Default is 1024, but cache sizes up to hundreds of thousands could boost the performance since Voikko analysis is a relatively slow process.
-* statsInterval - Defines the token interval to use when logging statistics. Default is 100000. Statistics are written in the Solr log and may help in fine-tuning the cache size.
+* statsInterval - Defines the token interval to use when logging statistics. Default is 100000. Statistics are written in the Solr log and may help in fine-tuning the cache size. Set to 0 to disable stats.
 
 Note that the package includes a small test app that can be used to display results of Voikko analysis. The test app can be run with the command
 
