@@ -16,7 +16,7 @@ Log out and back in for changes to take effect.
         ./configure
         make
         sudo make install
-        sudo ln -s /usr/local/lib/libvoikko.so.1.12.5 /usr/lib/libvoikko.so.1
+        sudo ln -s /usr/local/lib/libvoikko.so.1.* /usr/lib/libvoikko.so.1
         ldconfig 
 
 3. Install dictionaries
