@@ -7,11 +7,12 @@ These instructions are for CentOS 6, but can be adapted to other OS's.
         yum install malaga gcc gcc-c++ apache-maven
 Log out and back in for changes to take effect.
 2. Install Voikko
+   
+    Check for latest version from http://voikko.puimula.org/sources.html, here 3.7.1.
 
-        cd
-        wget http://downloads.sourceforge.net/project/voikko/libvoikko/3.4.1/libvoikko-3.4.1.tar.gz
-        tar -xzf libvoikko-3.4.1.tar.gz
-        cd libvoikko-3.4.1
+        wget http://www.puimula.org/voikko-sources/libvoikko/libvoikko-3.7.1.tar.gz
+        tar -xzf libvoikko-3.7.1.tar.gz
+        cd libvoikko-3.7.1
         ./configure
         make
         sudo make install
