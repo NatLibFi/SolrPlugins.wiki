@@ -10,6 +10,7 @@ Log out and back in for changes to take effect.
    
     Check for latest version from http://voikko.puimula.org/sources.html, here 3.7.1.
 
+        cd
         wget http://www.puimula.org/voikko-sources/libvoikko/libvoikko-3.7.1.tar.gz
         tar -xzf libvoikko-3.7.1.tar.gz
         cd libvoikko-3.7.1
