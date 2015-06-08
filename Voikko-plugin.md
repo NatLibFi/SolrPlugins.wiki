@@ -24,7 +24,7 @@ Log out and back in for changes to take effect.
 	* Download standard, medicine and morphoid dictionaries from http://www.puimula.org/htp/testing/voikko-snapshot/
 	* Unzip the packages into /etc/voikko (creates /etc/voikko/2/...)
 
-4. Compile, package and install the Java interface of libvoikko
+4. Compile, package and install the Java interface of libvoikko (or just download it from Maven)
    	
     	cd libvoikko-3.7.1/java
         mvn compile
