@@ -26,7 +26,7 @@ Log out and back in for changes to take effect.
 
 4. Compile, package and install the Java interface of libvoikko
    	
-    	cd libvoikko-3.4.1/java
+    	cd libvoikko-3.7.1/java
         mvn compile
     	mvn package
     	mvn install
