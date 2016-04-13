@@ -20,9 +20,9 @@ Log out and back in for changes to take effect.
         sudo ln -s /usr/local/lib/libvoikko.so.1.* /usr/lib/libvoikko.so.1
         ldconfig 
 
-3. Install dictionaries
-	* Download standard, medicine and morphoid dictionaries from http://www.puimula.org/htp/testing/voikko-snapshot/
-	* Unzip the packages into /etc/voikko (creates /etc/voikko/2/...)
+3. Install dictionary
+	* Download the morphoid dictionary from http://www.puimula.org/htp/testing/voikko-snapshot/
+	* Unzip the package into /etc/voikko (creates /etc/voikko/2/...)
 
 4. Compile, package and install the Java interface of libvoikko (or just download it from Maven)
    	
