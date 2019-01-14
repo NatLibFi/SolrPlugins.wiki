@@ -36,10 +36,12 @@ Log out and back in for changes to take effect.
         cd SolrPlugins/Voikko
         mvn compile
         mvn package
+        mkdir deps
+        mvn dependency:copy-dependencies -DoutputDirectory=deps
 		
 6. Copy the following jar files to solr/lib
-	* libvoikko.jar (created in step 4, found in target directory)
-	* solrvoikko2-x.y.z-SNAPSHOT.jar (created in step 5, found in target directory)
+	* deps/libvoikko-*.jar
+	* target/solrvoikko2-x.y.z-SNAPSHOT.jar
 	* jna.jar (download from https://github.com/twall/jna)
 
 7. Start using the plugin. See [Usage](Usage) for further details.
