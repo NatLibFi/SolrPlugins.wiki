@@ -1,4 +1,4 @@
-See the following pages for information on how to use this plugin.
+See the following pages for information on how to use the Voikko plugin.
 
 Installation:
 * [CentOS](Voikko-plugin-with-CentOS)
