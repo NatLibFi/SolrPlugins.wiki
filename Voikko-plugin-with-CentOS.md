@@ -41,23 +41,5 @@ Log out and back in for changes to take effect.
 	* libvoikko.jar (created in step 4, found in target directory)
 	* solrvoikko2-x.y.z-SNAPSHOT.jar (created in step 5, found in target directory)
 	* jna.jar (download from https://github.com/twall/jna)
-	
-7. Start using the plugin with the following filter declaration in Solr schema configuration
 
-        <filter class="fi.nationallibrary.ndl.solrvoikko2.VoikkoBaseformFilterFactory" expandCompounds="true" allAnalysis="true"/>
-
-The following options are available for configuring the behavior of the plugin:
-
-* minWordSize - Minimum word length to analyze. Shorter words are ignored. Default is 3.
-* expandCompounds - If true, compound words are also split (e.g. term "kuohuviiniä" is analyzed to "kuohuviini" and "kuohu" + "viini". Default is false.
-* minSubwordSize - Minimum split compound word length to accept. Shorter words are discarded. Default is 2.
-* maxSubwordSize - Maximum split compound word length to accept. Longer words are truncated. Default is 25.
-* allAnalysis - If true, all possible analysis of the word are used. Default is false meaning only the first analysis is used.
-* cacheSize - Defines the number of analysis to keep in a shared cache. The cache helps avoid repeated analysis of a term. Default is 1024, but cache sizes up to hundreds of thousands could boost the performance since Voikko analysis is a relatively slow process.
-* statsInterval - Defines the token interval to use when logging statistics. Default is 100000. Statistics are written in the Solr log and may help in fine-tuning the cache size. Set to 0 to disable stats.
-* dictionaryPath - Path pointing to Voikko dictionaries. This path is searched before the standard locations (e.g. /etc/voikko).
-Note that the package includes a small test app that can be used to display results of Voikko analysis. The test app can be run with the command
-
-    mvn exec:java -Dexec.mainClass="fi.nationallibrary.ndl.solrvoikko2.TestApp"
-
-It reads lines from standard input (so you can just enter words) and writes results to standard output. Press Ctrl-C and Enter to quit.
+7. Start using the plugin. See [Usage](Usage) for further details.
