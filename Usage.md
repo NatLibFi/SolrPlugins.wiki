@@ -1,6 +1,19 @@
 Put the following filter declaration into Solr schema configuration to start using the Voikko plugin:
 
-        <filter class="fi.nationallibrary.ndl.solrvoikko2.VoikkoBaseformFilterFactory" expandCompounds="true" allAnalysis="true"/>
+        <fieldType name="text" class="solr.TextField" positionIncrementGap="100">
+          <analyzer type="index">
+            ...
+            <filter class="fi.nationallibrary.ndl.solrvoikko2.VoikkoFilterFactory" expandCompounds="true" allAnalysis="true" cacheSize="10000" statsInterval="0"/>
+            ...
+          </analyzer>
+          <analyzer type="query">
+            ...
+            <filter class="fi.nationallibrary.ndl.solrvoikko2.VoikkoFilterFactory" expandCompounds="true" allAnalysis="true"/>
+            ...
+          </analyzer>
+        </fieldType>
+
+A full real-world schema using Voikko is available at https://github.com/NatLibFi/finna-solr/blob/master/vufind/biblio/conf/schema.xml.
 
 The following options are available for configuring the behavior of the plugin:
 
