@@ -4,5 +4,5 @@ Installation:
 * [CentOS](Voikko-plugin-with-CentOS)
 * [Ubuntu](Voikko-plugin-with-Ubuntu)
 
-Configuration with Solr:
-* [Configuration](Configuration)
+Configuration and Usage with Solr:
+* [Usage](Usage)
