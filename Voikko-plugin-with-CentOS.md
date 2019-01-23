@@ -40,7 +40,7 @@ These instructions are for CentOS 6, but can be adapted to other OS's.
         mkdir deps
         mvn dependency:copy-dependencies -DoutputDirectory=deps
 		
-6. Copy the following jar files to solr/lib
+6. Copy the following jar files to server/solr/lib (shared) or configset's directory
 	* deps/libvoikko-*.jar
 	* target/solrvoikko2-x.y.z-SNAPSHOT.jar
 	* jna.jar (download from https://github.com/twall/jna)
